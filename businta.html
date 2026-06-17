@@ -1,0 +1,184 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Ibu Sinta</title>
+<style>
+    body{
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg,#ffd6e8,#fff7cc);
+        margin:0;
+        padding:20px;
+        text-align:center;
+        color:#444;
+    }
+
+    .card{
+        max-width:700px;
+        margin:auto;
+        background:white;
+        padding:30px;
+        border-radius:20px;
+        box-shadow:0 10px 30px rgba(0,0,0,0.1);
+    }
+
+    h1{
+        color:#ff6b9d;
+    }
+
+    .game{
+        background:#f8f8f8;
+        padding:20px;
+        border-radius:15px;
+        margin:20px 0;
+    }
+
+    .grid{
+        display:grid;
+        grid-template-columns:repeat(5,60px);
+        gap:10px;
+        justify-content:center;
+        margin:20px 0;
+    }
+
+    .box{
+        width:60px;
+        height:60px;
+        background:#ffe8f1;
+        border-radius:10px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        font-size:24px;
+        font-weight:bold;
+        cursor:pointer;
+        transition:.3s;
+    }
+
+    .box:hover{
+        transform:scale(1.1);
+    }
+
+    .hidden{
+        color:transparent;
+    }
+
+    #message{
+        display:none;
+        margin-top:25px;
+        background:#fff7e6;
+        padding:20px;
+        border-radius:15px;
+        border:2px dashed #ffb84d;
+        animation:fade 1s;
+    }
+
+    @keyframes fade{
+        from{opacity:0;}
+        to{opacity:1;}
+    }
+
+    button{
+        background:#ff6b9d;
+        color:white;
+        border:none;
+        padding:12px 25px;
+        border-radius:30px;
+        cursor:pointer;
+        font-size:16px;
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>🎁 Misi Rahasia untuk Ibu Sinta 🎁</h1>
+
+    <p>
+        Sebelum membuka pesan terakhir, ada satu tantangan kecil.
+        Temukan huruf-huruf yang tersembunyi dan susun menjadi kata rahasia!
+    </p>
+
+    <div class="game">
+        <h3>Kata Rahasia terdiri dari 5 huruf</h3>
+
+        <div class="grid">
+            <div class="box">A</div>
+            <div class="box hidden">T</div>
+            <div class="box">K</div>
+            <div class="box hidden">E</div>
+            <div class="box">R</div>
+
+            <div class="box">M</div>
+            <div class="box hidden">R</div>
+            <div class="box">L</div>
+            <div class="box hidden">I</div>
+            <div class="box">N</div>
+
+            <div class="box">P</div>
+            <div class="box">J</div>
+            <div class="box hidden">M</div>
+            <div class="box">S</div>
+            <div class="box">Q</div>
+        </div>
+
+        <p>
+            Hint: Kata yang mewakili perasaan kami kepada Ibu.
+        </p>
+
+        <button onclick="showMessage()">Saya Sudah Menemukannya</button>
+    </div>
+
+    <div id="message">
+        <h2>❤️ TERIMA KASIH ❤️</h2>
+
+        <p>
+            Untuk Ibu Sinta,
+        </p>
+
+        <p>
+            Terima kasih karena telah menjadi guru yang luar biasa bagi Alif.
+            Di saat kami tidak selalu bisa mendampingi setiap langkah kecilnya di sekolah,
+            Ibu hadir dengan kesabaran, perhatian, dan kasih sayang yang begitu berarti.
+        </p>
+
+        <p>
+            Kami juga ingin memohon maaf apabila selama proses belajar terdapat sikap,
+            perkataan, atau hal-hal dari kami maupun Alif yang kurang berkenan.
+        </p>
+
+        <p>
+            Terima kasih telah membantu Alif bertumbuh, belajar, dan menjadi pribadi yang lebih baik.
+            Tidak semua pahlawan memakai jubah, sebagian memilih menjadi guru.
+        </p>
+
+        <p>
+            Semoga Ibu Sinta selalu diberikan kesehatan, kebahagiaan,
+            dan kemudahan dalam setiap langkah.
+        </p>
+
+        <h3>
+            Dengan penuh rasa hormat dan terima kasih,
+            <br><br>
+            Orang Tua Alif ❤️
+        </h3>
+    </div>
+</div>
+
+<script>
+function showMessage(){
+    let jawaban = prompt("Masukkan kata rahasianya:");
+    
+    if(jawaban && jawaban.toUpperCase() === "HEBAT"){
+        alert("Hampir benar! Kata lengkapnya adalah TERIMA KASIH ❤️");
+    }
+
+    document.getElementById("message").style.display = "block";
+}
+</script>
+
+</body>
+</html>
+```
